@@ -22,7 +22,7 @@
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://www.nickgoff.com" />
 
-    <!-- Zero-file inline SVG monogram favicon ("NG" in your teal brand color) -->
+    <!-- Zero-file inline SVG monogram favicon -->
     <link
       rel="icon"
       type="image/svg+xml"
@@ -48,6 +48,7 @@
             <span></span>
           </button>
 
+          <!-- Navigation Links -->
           <ul class="nav-links" id="nav-links">
             <li><a href="#home">Home</a></li>
             <li><a href="#engineering">Engineering</a></li>
@@ -60,15 +61,23 @@
       </div>
     </header>
 
+    <!-- Hero Section -->
     <section id="home" class="hero-background">
       <div class="container hero-content">
-        <h1>AI &amp; Software Developer — Creative Technologist</h1>
+        <h1>AI Evaluator, Developer & Creative Technologist</h1>
         <p>
-          Building technical solutions with code, 3D modeling, and media
-          production.
+          Multimodal AI evaluation, full-stack web builds, and end-to-end 3D and
+          video production.
         </p>
         <a class="btn btn-primary" href="#engineering">View Projects</a>
-        <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+        <a
+          href="assets/nick-goff-resume.pdf"
+          class="btn btn-secondary"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Resume
+        </a>
       </div>
     </section>
 
@@ -87,10 +96,10 @@
                 <span class="badge">Live Build</span>
               </div>
               <p>
-                Migrated from a visual site builder (Wix) to a custom,
-                zero-dependency front-end architecture built from scratch.
-                Designed for fast load times, responsive grid layouts, and clean
-                semantic HTML5/CSS3 structure.
+                Replaced a legacy Wix site with a custom, zero-dependency
+                front-end built from scratch. Engineered for fast load times,
+                responsive CSS Grid/Flexbox layouts, semantic HTML5, and
+                optimized self-hosted media.
               </p>
               <ul class="tech-tags">
                 <li>HTML5</li>
@@ -99,47 +108,53 @@
                 <li>Responsive UI</li>
               </ul>
               <div class="card-links">
-                <a href="#home">nickgoff.com &rarr;</a>
+                <a
+                  href="https://github.com/Nick-Goff/Portfolio-Site"
+                  class="project-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View Source on GitHub →
+                </a>
               </div>
             </article>
 
-            <!-- Card 2: Custom PC & 3D Workstation Builds -->
+            <!-- Card 2: Custom E-Commerce & Client Sites -->
             <article class="card">
               <div class="card-header">
-                <h3>Custom PC &amp; 3D Workstation Builds</h3>
-                <span class="badge">Systems & Logic</span>
+                <h3>Custom E-Commerce & Client Sites</h3>
+                <span class="badge">Production Web</span>
               </div>
               <p>
-                Designed, assembled, and configured custom gaming systems and
-                high-performance workstations tailored for CAD, Blender
-                modeling, and 3D rendering workloads. Experienced in component
-                selection, thermal management, OS installation, and hardware
-                diagnostics and system-level troubleshooting.
+                Engineered custom websites and Shopify storefronts for brands
+                and small businesses—writing HTML, CSS, and JavaScript
+                overrides, configuring technical SEO, and optimizing mobile
+                conversion.
               </p>
               <ul class="tech-tags">
-                <li>Custom Workstations</li>
-                <li>PC Hardware</li>
-                <li>CAD / 3D Specs</li>
-                <li>Diagnostics</li>
+                <li>Shopify / Web Builders</li>
+                <li>HTML5 / CSS3 / JS</li>
+                <li>Technical SEO</li>
+                <li>UI / UX</li>
               </ul>
             </article>
 
-            <!-- Card 3: Backend & AI Development Track -->
+            <!-- Card 3: AI Output Auditing & Python Backend -->
             <article class="card">
               <div class="card-header">
-                <h3>Backend Engineering & AI Workflows</h3>
-                <span class="badge">In Progress</span>
+                <h3>AI Output Auditing & Python Backend</h3>
+                <span class="badge">Active Work</span>
               </div>
               <p>
-                Building backend fundamentals through structured coursework
-                (Boot.dev) alongside daily work evaluating and refining AI model
-                outputs, edge cases, and prompt/response reliability in a remote
-                tech environment.
+                Auditing AI-generated web apps, interactive 3D scenes, and
+                front-end code for logic bugs, rendering defects, and prompt
+                adherence at Workada—while building backend Python and CLI/Git
+                workflows through Boot.dev.
               </p>
               <ul class="tech-tags">
                 <li>Python</li>
-                <li>Backend Systems</li>
-                <li>AI Evaluation</li>
+                <li>AI Model QA</li>
+                <li>Code & Logic Review</li>
                 <li>CLI / Git</li>
               </ul>
             </article>
@@ -178,88 +193,158 @@
 
           <!-- Media Cards Grid -->
           <div class="grid">
-            <!-- Card 1: Controller Hologram (3D / VFX) -->
-            <article
-              class="card media-card"
-              data-category="3d"
-              data-media-type="youtube"
-              data-media-src="u8NXWIKGm1E"
-              data-title="Controller Hologram — 3D Visualization &amp; Shader FX"
-              data-badge="3D &amp; VFX"
-              data-details="Modeled a custom game controller from scratch and built a procedural holographic shader, volumetric glow, and camera animation pipeline. Focused on clean hard-surface topology, emissive material nodes, and crisp lighting presentation."
-            >
-              <div class="media-thumb">
-                <img
-                  src="Images\Hologram Controller - thumb.webp"
-                  alt="Controller hologram 3D render preview"
-                />
-                <span class="play-pill">&#9654; Play Video</span>
-              </div>
-              <div class="card-header">
-                <h3>Controller Hologram 3D Render</h3>
-                <span class="badge">3D &amp; VFX</span>
-              </div>
-              <p>
-                Hard-surface 3D modeling, procedural hologram shader nodes, and
-                animated lighting presentation.
-              </p>
-              <ul class="tech-tags">
-                <li>3D Modeling</li>
-                <li>Procedural Shaders</li>
-                <li>Lighting &amp; Render</li>
-              </ul>
-            </article>
-
-            <!-- Card 2: Hard-Surface & Environment 3D Models -->
+            <!-- Card 1: Bowling Lane Physics Animation -->
             <article
               class="card media-card"
               data-category="3d"
               data-media-type="image"
-              data-media-src="Images\Project Bowling.mkv, Images\BowlingBallSmash - full.webp, Images\Project Donut Video File0001-0250.webm, Images\Chess Set Photo - Full.webp, Images\Chess Set Photo Angle 3 - Full.webp"
-              data-title="Hard-Surface &amp; Environment 3D Assets"
-              data-badge="3D Pipeline"
-              data-details="Custom 3D props and environment assets built end-to-end—from blockout and clean sub-D topology to UV unwrapping, PBR texturing, and final scene lighting."
+              data-media-src="Images/Project Bowling.webm, Images/BowlingBallSmash - full.webp"
+              data-title="Bowling Lane Physics Animation"
+              data-badge="Blender 3D"
+              data-details="Built and animated a complete bowling alley sequence in Blender. Modeled the lane, ball, and pins with clean hard-surface topology, simulated rigid-body pin collisions paired with keyframe animation, and dialed in custom procedural wood and glossy shaders under studio area lighting."
             >
               <div class="media-thumb">
                 <video
-                  src="Images\Project Bowling.mkv"
-                  poster="images/3d-environment-thumb.webp"
+                  src="Images/Project Bowling.webm"
                   autoplay
                   loop
                   muted
                   playsinline
                 ></video>
                 <span class="play-pill">View Gallery</span>
-                <span class="play-pill">View Gallery</span>
               </div>
               <div class="card-header">
-                <h3>Hard-Surface &amp; Environment Models</h3>
-                <span class="badge">3D Pipeline</span>
+                <h3>Bowling Lane Physics Animation</h3>
+                <span class="badge">Blender 3D</span>
               </div>
               <p>
-                Custom 3D assets crafted with clean topology, UV unwrapping, PBR
-                materials, and studio lighting.
+                Keyframed bowling scene in Blender combining rigid-body pin
+                collisions, custom lane shaders, and studio lighting.
               </p>
               <ul class="tech-tags">
-                <li>Topology &amp; UV</li>
-                <li>PBR Texturing</li>
-                <li>3D Rendering</li>
+                <li>Blender</li>
+                <li>Rigid-Body Physics</li>
+                <li>Keyframe Animation</li>
               </ul>
             </article>
 
-            <!-- Card 3: Welcome to Guatemala Travel Ad -->
+            <!-- Card 2: Donut Animation -->
+            <article
+              class="card media-card"
+              data-category="3d"
+              data-media-type="image"
+              data-media-src="Images/Project Donut Video File0001-0250.webm"
+              data-title="Donut Animation"
+              data-badge="Blender 3D"
+              data-details="Created a photorealistic animated donut render in Blender leveraging procedural Geometry Nodes to randomize sprinkle placement, scale, and color across both the icing surface and an animated falling rain simulation, paired with subsurface scattering shaders and depth-of-field camera work."
+            >
+              <div class="media-thumb">
+                <video
+                  src="Images/Project Donut Video File0001-0250.webm"
+                  autoplay
+                  loop
+                  muted
+                  playsinline
+                ></video>
+                <span class="play-pill">Enlarge</span>
+              </div>
+              <div class="card-header">
+                <h3>Donut Animation</h3>
+                <span class="badge">Procedural 3D</span>
+              </div>
+              <p>
+                Photorealistic Blender render using procedural geometry nodes
+                for sprinkle scattering, subsurface icing shaders, and falling
+                particle physics.
+              </p>
+              <ul class="tech-tags">
+                <li>Blender</li>
+                <li>Procedural Nodes</li>
+                <li>Subsurface Shaders</li>
+              </ul>
+            </article>
+
+            <!-- Card 3: Blender Fluid & Water Simulation -->
+            <article
+              class="card media-card"
+              data-category="3d"
+              data-media-type="image"
+              data-media-src="Images/Suzzanne Water Sim0001-0100.webm"
+              data-title="Fluid Physics & Refraction Study"
+              data-badge="Fluid Sim"
+              data-details="Configured and baked a dynamic fluid simulation in Blender—tuning domain resolution, surface tension, and viscosity alongside physically accurate index-of-refraction (IOR) water shaders and lighting to capture realistic fluid motion and light dispersion."
+            >
+              <div class="media-thumb">
+                <video
+                  src="Images/Suzzanne Water Sim0001-0100.webm"
+                  autoplay
+                  loop
+                  muted
+                  playsinline
+                ></video>
+                <span class="play-pill">Enlarge</span>
+              </div>
+              <div class="card-header">
+                <h3>Fluid Physics & Refraction Study</h3>
+                <span class="badge">Fluid Sim</span>
+              </div>
+              <p>
+                Baked liquid simulation in Blender featuring dynamic fluid
+                meshing, refractive glass/water shaders, and studio caustics.
+              </p>
+              <ul class="tech-tags">
+                <li>Blender</li>
+                <li>Fluid Simulation</li>
+                <li>Refraction Shaders</li>
+              </ul>
+            </article>
+
+            <!-- Card 4: Controller Hologram -->
+            <article
+              class="card media-card"
+              data-category="video"
+              data-media-type="youtube"
+              data-media-src="u8NXWIKGm1E"
+              data-title="Controller Hologram VFX Composite"
+              data-badge="Motion VFX"
+              data-details="Tracked live-action camera and hand movement on stock controller footage in Adobe After Effects, parenting a custom-animated PlayStation hologram graphic with flicker keyframes, directional glow, scanline texture, and chromatic post-effects to anchor it into the scene."
+            >
+              <div class="media-thumb">
+                <img
+                  src="Images/Hologram Controller - thumb.webp"
+                  alt="Controller hologram 3D render preview"
+                />
+                <span class="play-pill">&#9654; Play Video</span>
+              </div>
+              <div class="card-header">
+                <h3>Controller Hologram VFX Composite</h3>
+                <span class="badge">Motion VFX</span>
+              </div>
+              <p>
+                Motion-tracked the PlayStation symbol to live-action controller
+                movement in After Effects with animated hologram flicker and
+                glow.
+              </p>
+              <ul class="tech-tags">
+                <li>After Effects</li>
+                <li>Motion Tracking</li>
+                <li>VFX Compositing</li>
+              </ul>
+            </article>
+
+            <!-- Card 5: Welcome to Guatemala Travel Ad -->
             <article
               class="card media-card"
               data-category="video"
               data-media-type="youtube"
               data-media-src="xlQsoD4SiHY"
               data-title="&ldquo;Welcome to Guatemala&rdquo; — Commercial Travel Spot"
-              data-badge="Travel Ad"
-              data-details="Produced and edited a high-energy promotional travel commercial showcasing Guatemala's landscapes and culture. Handled rhythmic pacing, dynamic transitions, color grading, and multi-layered sound design."
+              data-badge="Commercial"
+              data-details="Produced a full spec travel commercial from curated stock footage—writing the voiceover script, directing AI narration, licensing and mixing music via Epidemic Sound, color grading in Premiere Pro, and rotoscoping the foreground subject in After Effects so 3D-tracked title typography passes seamlessly behind her."
             >
               <div class="media-thumb">
                 <img
-                  src="Images\welcome to Gua. - thumbnail.webp"
+                  src="Images/welcome to Gua. - thumbnail.webp"
                   alt="Welcome to Guatemala travel ad frame"
                 />
                 <span class="play-pill">&#9654; Play Video</span>
@@ -269,29 +354,73 @@
                 <span class="badge">Commercial</span>
               </div>
               <p>
-                Promotional travel commercial featuring rhythmic cut pacing,
-                cinematic color grading, and sound design.
+                Scripted, edited, and color-graded spec travel ad featuring a
+                rotoscoped foreground text reveal in Premiere Pro and After
+                Effects.
               </p>
               <ul class="tech-tags">
-                <li>Commercial Editing</li>
-                <li>Color Grading</li>
-                <li>Sound Design</li>
+                <li>Premiere Pro</li>
+                <li>After Effects Rotoscoping</li>
+                <li>Color & Sound</li>
               </ul>
             </article>
 
-            <!-- Card 4: Feature YouTube Production -->
+            <!-- Card 6: Final Ascent Game Trailer -->
+            <article
+              class="card media-card"
+              data-category="video"
+              data-media-type="youtube"
+              data-media-src="QnB5sEw_Yp0"
+              data-title='Steam "Final Ascent" Release Trailer'
+              data-badge="Game Trailer"
+              data-details="Produced the promotional release trailer for an independent game published on Steam. Captured in-engine gameplay sequences, structured trailer pacing around key mechanics, designed animated title cards, and mixed music and SFX for storefront presentation."
+            >
+              <div class="media-thumb">
+                <img
+                  src="Images/final-ascent.webp"
+                  alt="YouTube video production frame"
+                />
+
+                <span class="play-pill">&#9654; Play Video</span>
+              </div>
+              <div class="card-header">
+                <h3>Steam &quot;Final Ascent&quot; Release Trailer</h3>
+                <span class="badge">Game Trailer</span>
+              </div>
+              <p>
+                Edited and paced the official launch trailer for an indie game
+                released on Steam—combining gameplay capture, title motion
+                graphics, and sound design.
+              </p>
+              <ul class="tech-tags">
+                <li>Davinci Resolve</li>
+                <li>Motion Graphics</li>
+                <li>Game Trailer</li>
+              </ul>
+              <a
+                href="https://www.youtube.com/xodas"
+                class="project-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                onclick="event.stopPropagation()"
+              >
+                Visit YouTube Channel &rarr;
+              </a>
+            </article>
+
+            <!-- Card 7: Feature YouTube Production -->
             <article
               class="card media-card"
               data-category="video"
               data-media-type="youtube"
               data-media-src="2OMF2R9Ase8?si=q5SryGwrzZUssD4F"
               data-title="End-to-End YouTube Video Production"
-              data-badge="YouTube"
-              data-details="Concepted, scripted, shot, and edited long-form YouTube content from raw footage to final delivery. Managed camera framing, voiceover audio cleanup, motion graphics callouts, and retention-focused pacing."
+              data-badge="1M+ Views"
+              data-details="Planned, scripted, recorded, edited, and marketed 200+ long-form guides and features for a 5,000+ subscriber World of Warcraft channel generating 1M+ views. Handled multi-track voiceover mastering, motion callouts, pacing, and search-driven YouTube SEO strategy."
             >
               <div class="media-thumb">
                 <img
-                  src="Images\Xodas Branding Large.webp"
+                  src="Images/Xodas Branding Large.webp"
                   alt="YouTube video production frame"
                 />
 
@@ -299,64 +428,74 @@
               </div>
               <div class="card-header">
                 <h3>YouTube Channel Feature Production</h3>
-                <span class="badge">Shot &amp; Edited</span>
+                <span class="badge">1M+ Views</span>
               </div>
               <p>
-                Full-cycle production covering cinematography, voiceover audio
-                engineering, motion callouts, and editing.
+                Full-cycle production for a 5,000+ subscriber gaming
+                channel—covering scripting, gameplay capture, voiceover
+                mastering, editing, and YouTube SEO.
               </p>
               <ul class="tech-tags">
-                <li>Cinematography</li>
-                <li>Non-Linear Editing</li>
+                <li>Premiere Pro</li>
                 <li>Audio Mastering</li>
+                <li>YouTube SEO</li>
               </ul>
+              <a
+                href="https://www.youtube.com/xodas"
+                class="project-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                onclick="event.stopPropagation()"
+              >
+                Visit YouTube Channel &rarr;
+              </a>
             </article>
 
-            <!-- Card 5: YouTube Thumbnails Composite -->
+            <!-- Card 8: High-CTR YouTube Thumbnail Suite -->
             <article
               class="card media-card"
               data-category="design"
               data-media-type="image"
-              data-media-src="Images\Ultimate Frost PvE Guide - full.webp, Images\Frost DK Weapon Swapping.webp, Images\20 must have addons wrath classic.webp, Images\Dual Wield vs 2 Hander TM.webp, Images\HOW MANY TRINKETS.webp, Images\Let there be Carnage PvP Montage thumbnail.webp, Images\Xalatath backstory thumbnail.webp"
+              data-media-src="Images/Ultimate Frost PvE Guide - full.webp, Images/Frost DK Weapon Swapping.webp, Images/20 must have addons wrath classic.webp, Images/Dual Wield vs 2 Hander TM.webp, Images/HOW MANY TRINKETS.webp, Images/Let there be Carnage PvP Montage thumbnail.webp, Images/Xalatath backstory thumbnail.webp"
               data-title="High-CTR YouTube Thumbnail Systems"
-              data-badge="Thumbnails"
-              data-details="A collection of custom YouTube thumbnails engineered for mobile legibility and click-through performance—combining subject isolation, rim lighting, color separation, and bold focal hierarchy."
+              data-badge="11% Avg CTR"
+              data-details="Designed high-contrast YouTube thumbnails combining custom 3D character poses exported from WoW Model Viewer with multi-layer compositing, dramatic rim lighting, depth separation, and bold mobile-first typography in Adobe Photoshop and Affinity Photo—sustaining an 11% channel-wide average CTR."
             >
               <div class="media-thumb">
                 <img
-                  src="Images\Frost Guide - thumb.webp"
+                  src="Images/Frost Guide - thumb.webp"
                   alt="Grid of custom YouTube thumbnails"
                 />
                 <span class="play-pill">View Gallery</span>
               </div>
               <div class="card-header">
-                <h3>YouTube Thumbnail Design Suite</h3>
-                <span class="badge">Thumbnails</span>
+                <h3>High-CTR YouTube Thumbnail Suite</h3>
+                <span class="badge">11% Avg CTR</span>
               </div>
               <p>
-                High-contrast digital compositions built for instant
-                readability, depth separation, and visual storytelling.
+                Custom thumbnails engineered in Photoshop and Affinity
+                Photo—averaging an 11% click-through rate across 200+ uploads.
               </p>
               <ul class="tech-tags">
-                <li>Compositing</li>
-                <li>Color &amp; Contrast</li>
-                <li>Typography</li>
+                <li>Photoshop</li>
+                <li>Affinity Photo</li>
+                <li>WoW Model Viewer</li>
               </ul>
             </article>
 
-            <!-- Card 6: Brand Identity & Logo Suite -->
+            <!-- Card 9: Promotional Flyers & Social Banners -->
             <article
               class="card media-card"
               data-category="design"
               data-media-type="image"
-              data-media-src="Images\Fiverr Web Design Flyer.webp, Images\Wooden Fish Logo Mach 3 FINAL.webp, Images\Xodas Branding Large.webp, Images\Xodas Profile Pic PNG.webp, Images\YouTube Banner Channel 2.webp, Images\nick-goff-avatar.webp, Images\Nick Signature Messy.webp, Images\Bad RNG Guild Logo.webp, Images\Larz Bot 2.webp, Images\Larz Paper4.webp"
+              data-media-src="Images/Bad RNG Guild Logo.webp, Images/Wooden Fish Logo Mach 3 FINAL.webp, Images/Xodas Branding Large.webp, Images/Xodas Profile Pic PNG.webp, Images/YouTube Banner Channel 2.webp, Images/nick-goff-avatar.webp, Images/Nick Signature Messy.webp, Images/Bad RNG Guild Logo.webp, Images/Larz Bot 2.webp, Images/Larz Paper4.webp"
               data-title="Brand Identity &amp; Custom Logo Marks"
-              data-badge="Branding"
-              data-details="Vector logo marks, wordmarks, and brand systems designed for independent creators, studios, and local businesses—built to scale cleanly from favicons to commercial signage."
+              data-badge="Marketing Design"
+              data-details="Designed conversion-focused promotional flyers, channel banners, and web service graphics for client marketing campaigns and freelance offerings—pairing clear visual hierarchy and custom typography with platform-specific aspect ratios for print and digital distribution."
             >
               <div class="media-thumb">
                 <img
-                  src="Images\Fiverr Web Design Flyer.webp"
+                  src="Images/Bad RNG Guild Logo.webp"
                   alt="Collection of custom vector logos"
                 />
 
@@ -364,16 +503,17 @@
               </div>
               <div class="card-header">
                 <h3>Brand Identity &amp; Logo Design</h3>
-                <span class="badge">Vector Systems</span>
+                <span class="badge">Marketing Design</span>
               </div>
               <p>
-                Scalable vector logos and visual identity marks created for
-                studios, channels, and small businesses.
+                Promotional flyers, social media banners, and web graphics
+                created for client campaigns, freelance services, and digital
+                storefronts.
               </p>
               <ul class="tech-tags">
-                <li>Vector Illustration</li>
-                <li>Brand Identity</li>
-                <li>Grid Alignment</li>
+                <li>Layout & Print</li>
+                <li>Social Banners</li>
+                <li>Visual Hierarchy</li>
               </ul>
             </article>
           </div>
@@ -393,36 +533,34 @@
               <div class="card">
                 <div class="card-header">
                   <div>
-                    <h3>AI Multimodal Evaluator / Data Annotator</h3>
-                    <p class="role-org">Remote</p>
+                    <h3>Multimodal Agent & AI Data Annotator</h3>
+                    <p class="role-org">Workada · Remote</p>
                   </div>
                   <span class="badge">Current</span>
                 </div>
                 <ul class="role-bullets">
                   <li>
-                    Evaluate and benchmark foundation AI models across complex
-                    multimodal environments—including interactive 3D
-                    simulations, games, generated audio/video, and character
-                    animations.
+                    Promoted from image/video annotation to multimodal agent
+                    testing—auditing AI-generated interactive games, 3D
+                    simulations, and full web applications.
                   </li>
                   <li>
-                    Conduct deep-dive side-by-side quality assessments (up to
-                    2.5 hours per task), scoring outputs on naturalness,
-                    acoustic/visual fidelity, logical accuracy, and functional
-                    behavior.
+                    Evaluate avatar-to-animation outputs for Meta, scoring
+                    character physics, movement realism, scene continuity, and
+                    prompt adherence.
                   </li>
                   <li>
-                    Author detailed technical justifications (500–1,000+
-                    characters) diagnosing edge-case model failures, structural
-                    flaws, and code/file-structure anomalies to guide model
+                    Inspect generated front-end code and file structures for
+                    rendering bugs and logic defects, authoring structured
+                    technical justifications (500–1,000+ chars) to guide model
                     alignment.
                   </li>
                 </ul>
                 <ul class="tech-tags">
                   <li>Multimodal AI Evaluation</li>
-                  <li>3D &amp; Audio QA</li>
-                  <li>Edge-Case Analysis</li>
-                  <li>Code &amp; File Review</li>
+                  <li>3D & Physics Review</li>
+                  <li>Code & DOM Inspection</li>
+                  <li>RLHF Alignment</li>
                 </ul>
               </div>
             </article>
@@ -433,36 +571,33 @@
               <div class="card">
                 <div class="card-header">
                   <div>
-                    <h3>Owner &amp; Audio / Digital Media Producer</h3>
-                    <p class="role-org">
-                      Independent Recording Studio &amp; Media Production
-                    </p>
+                    <h3>Web Developer & Creative Production Specialist</h3>
+                    <p class="role-org">Morii · Bentonville, AR</p>
                   </div>
-                  <span class="badge">Studio &amp; Web</span>
+                  <span class="badge">Web & Product</span>
                 </div>
                 <ul class="role-bullets">
                   <li>
-                    Founded and operated an independent recording studio,
-                    engineering, mixing, and producing multi-track sessions for
-                    local artists—supported by formal college study in audio
-                    engineering and business management.
+                    Designed, built, and customized the Morii Shopify storefront
+                    using custom HTML, CSS, and JavaScript overrides alongside
+                    social commerce integrations.
                   </li>
                   <li>
-                    Designed, built, and maintained custom websites, graphic
-                    assets, and long-form video content for small businesses,
-                    independent clients, and a personal YouTube channel.
+                    Directed, shot, and edited all commercial product
+                    photography and promotional video assets for web and social
+                    campaigns.
                   </li>
                   <li>
-                    Managed end-to-end client workflows, scheduling,
-                    acoustics/hardware troubleshooting, and post-production
-                    pipelines.
+                    Manufactured signature wooden folding cornhole chairs from
+                    raw materials and drove direct-to-consumer sales at regional
+                    trade shows and markets.
                   </li>
                 </ul>
                 <ul class="tech-tags">
-                  <li>Audio Engineering</li>
-                  <li>Web &amp; Graphic Design</li>
-                  <li>Video Production</li>
-                  <li>Business Operations</li>
+                  <li>Shopify Development</li>
+                  <li>HTML / CSS / JS</li>
+                  <li>Commercial Media</li>
+                  <li>Product Fabrication</li>
                 </ul>
               </div>
             </article>
@@ -473,28 +608,31 @@
               <div class="card">
                 <div class="card-header">
                   <div>
-                    <h3>Fabrication &amp; Prototyping Technician</h3>
-                    <p class="role-org">Steam Rocket Engine LLC</p>
+                    <h3>CAD Designer & CNC Operator</h3>
+                    <p class="role-org">
+                      Steam Rocket Engine · Bella Vista, AR
+                    </p>
                   </div>
-                  <span class="badge">Fabrication</span>
+                  <span class="badge">CAD / CAM</span>
                 </div>
                 <ul class="role-bullets">
                   <li>
-                    Collaborated on end-to-end custom prototyping and commercial
-                    signage for local businesses, translating concepts from
-                    digital CAD designs into physical products.
+                    Engineered 2D and 3D CAD models in Fusion 360 and AutoCAD
+                    for custom mechanical parts and functional consumer
+                    prototypes.
                   </li>
                   <li>
-                    Operated and maintained precision manufacturing equipment
-                    including 3D printers, CNC machines, and laser cutters,
-                    alongside hands-on welding and product carpentry.
+                    Translated digital designs into production runs—configuring
+                    CNC toolpaths, machine setup, material calibration, and
+                    quality tolerances.
                   </li>
                 </ul>
                 <ul class="tech-tags">
-                  <li>CAD Design</li>
-                  <li>3D Printing &amp; CNC</li>
+                  <li>Fusion 360</li>
+                  <li>AutoCAD</li>
+                  <li>CNC Machining</li>
                   <li>Laser Cutting</li>
-                  <li>Welding &amp; Prototyping</li>
+                  <li>Digital Prototyping</li>
                 </ul>
               </div>
             </article>
@@ -505,23 +643,66 @@
               <div class="card">
                 <div class="card-header">
                   <div>
-                    <h3>Retail Store Manager &amp; Operations</h3>
-                    <p class="role-org">Operations &amp; Grounds Management</p>
+                    <h3>Retail Store Manager</h3>
+                    <p class="role-org">Ohmies · Bentonville, AR</p>
                   </div>
                   <span class="badge">Leadership</span>
                 </div>
                 <ul class="role-bullets">
                   <li>
-                    Directed daily store operations, inventory workflows, and
-                    team coordination in a fast-paced retail environment,
-                    building on a background in residential renovation and
-                    grounds management.
+                    Led a 5-person store team to consistently exceed monthly
+                    revenue targets while ranking as the #1 salesperson
+                    company-wide.
+                  </li>
+                  <li>
+                    Owned end-to-end store operations—including hiring, staff
+                    coaching, inventory forecasting, local event execution, and
+                    escalated customer resolution.
                   </li>
                 </ul>
                 <ul class="tech-tags">
                   <li>Team Leadership</li>
-                  <li>Inventory &amp; Logistics</li>
-                  <li>Operations</li>
+                  <li>#1 Company Sales</li>
+                  <li>Operations & Inventory</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Role 5 -->
+            <article class="timeline-item">
+              <div class="timeline-marker"></div>
+              <div class="card">
+                <div class="card-header">
+                  <div>
+                    <h3>Sound Engineer & Digital Producer</h3>
+                    <p class="role-org">
+                      Tesla Productions & Xodas Gaming · Self-Employed
+                    </p>
+                  </div>
+                  <span class="badge">Media & Audio</span>
+                </div>
+                <ul class="role-bullets">
+                  <li>
+                    Built and scaled a gaming/tech YouTube channel to 5,000+
+                    subscribers and 1M+ views across 200+ scripted, edited, and
+                    SEO-optimized videos (11% average CTR).
+                  </li>
+                  <li>
+                    Produced 100+ live broadcasts on Twitch, growing an audience
+                    of thousands while managing multi-scene OBS workflows, live
+                    audio routing, and stream encoding stability.
+                  </li>
+                  <li>
+                    Founded and operated Tesla Productions, an independent
+                    recording studio—managing artist sessions, vocal coaching,
+                    acoustic setup, and multi-track mixing/mastering.
+                  </li>
+                </ul>
+                <ul class="tech-tags">
+                  <li>YouTube SEO (1M+ Views)</li>
+                  <li>Twitch & OBS Broadcast</li>
+                  <li>Audio Mastering</li>
+                  <li>Premiere & After Effects</li>
                 </ul>
               </div>
             </article>
@@ -610,7 +791,7 @@
           </p>
 
           <div class="contact-grid">
-            <!-- Left: Static Form (Ready for Formspree / Web3Forms) -->
+            <!-- Left: Contact Form -->
             <form
               class="card contact-form"
               action="https://api.web3forms.com/submit"
@@ -621,6 +802,7 @@
                 name="access_key"
                 value="a4d00a51-ccd0-4be3-84ae-208e0f11cbbe"
               />
+
               <!-- Honeypot field to block spam bots invisibly -->
               <input
                 type="checkbox"
