@@ -25,3 +25,6 @@ A zero-dependency, mobile-responsive developer and creative technologist portfol
 ├── Images/             # Optimized .webp thumbnails, portraits, and gallery assets
 ├── assets/             # Self-hosted .webm video loops and downloadable resume PDF
 └── CNAME               # Custom domain configuration for GitHub Pages
+
+git clone [https://github.com/Nick-Goff/Portfolio-Site.git](https://github.com/Nick-Goff/Portfolio-Site.git)
+cd Portfolio-Site
